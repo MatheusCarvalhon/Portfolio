@@ -26,7 +26,7 @@ Por fim temos uma seção que demonstra minhas experiências e outra possuindo m
 
 <img width="1919" height="701" alt="Captura de tela 2026-09-05 124308" src="https://github.com/user-attachments/assets/074d02c7-d41d-4157-ad27-0c97419610f8" />
 
-Link do Portifólio no figma: https://www.figma.com/make/zsu2Q8i8E0PVHHEfArk7LM/Portfolio-Design-Layout?t=GYtFbn9tWTyb3c1H-20&fullscreen=1&preview-route=%2F%23contato
+Link do Portifólio no figma: https://www.figma.com/make/zsu2Q8i8E0PVHHEfArk7LM/Portfolio-Design-Layout?fullscreen=1&t=zoiPA4SUOVStDJ6v-1&code-node-id=0-6
 
 
 
