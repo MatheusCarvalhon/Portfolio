@@ -23,7 +23,7 @@ Use `npm run build` para gerar os arquivos em `dist/` e `npm run preview` para v
 
 ## Deploy
 
-[Portfólio publicado na Vercel](https://portfolio-xi-rouge-573jr89dl3.vercel.app/)
+[Portfólio publicado na Vercel](https://xn--portflio-matheus-9ub.vercel.app/)
 
 ## Capturas do build local
 
