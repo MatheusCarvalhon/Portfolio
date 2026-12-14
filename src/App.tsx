@@ -1,5 +1,5 @@
 import { MotionConfig } from 'framer-motion'
-import { HashRouter, Navigate, Route, Routes } from 'react-router'
+import { BrowserRouter, Navigate, Route, Routes } from 'react-router'
 import { Layout } from './components/Layout'
 import { ThemeProvider } from './contexts/ThemeContext'
 import { HomePage } from './pages/HomePage'
@@ -10,7 +10,7 @@ export function App() {
   return (
     <ThemeProvider>
       <MotionConfig reducedMotion="user">
-        <HashRouter>
+        <BrowserRouter>
           <Routes>
             <Route element={<Layout />}>
               <Route index element={<HomePage />} />
@@ -19,7 +19,7 @@ export function App() {
               <Route path="*" element={<Navigate to="/" replace />} />
             </Route>
           </Routes>
-        </HashRouter>
+        </BrowserRouter>
       </MotionConfig>
     </ThemeProvider>
   )
