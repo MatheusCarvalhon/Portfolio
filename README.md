@@ -2,7 +2,7 @@
 
 Portfólio pessoal com páginas de apresentação, projetos e contato, layout responsivo e temas claro e escuro. Na página Projetos, é possível filtrar os trabalhos por categoria e consultar a quantidade de repositórios públicos pela API do GitHub.
 
-[Acessar o portfólio na Vercel](https://xn--portflio-matheus-9ub.vercel.app/)
+[Acessar o portfólio na Vercel](https://matheus-nunes-portfolio.vercel.app/)
 
 ## Capturas de tela
 
